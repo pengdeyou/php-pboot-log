@@ -1,0 +1,42 @@
+{
+    "name": "phpboot/log",
+    "description": "phpboot-log —— 日志审计统一抽象：三类日志模型、字段规范、脱敏、查询与分页（零依赖，对齐家族 LOG-BEHAVIOR 规范 F01~F20）",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "log",
+        "audit",
+        "masking",
+        "query",
+        "zero-dependency"
+    ],
+    "homepage": "https://github.com/pengdeyou/php-pboot-log",
+    "authors": [
+        {
+            "name": "Dayu",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": ">=8.1"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "PbootLog\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "PbootLog\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
