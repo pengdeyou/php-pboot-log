@@ -1,5 +1,5 @@
 {
-    "name": "phpboot/log",
+    "name": "pengdeyou/phpboot-log",
     "description": "phpboot-log —— 日志审计统一抽象：三类日志模型、字段规范、脱敏、查询与分页（零依赖，对齐家族 LOG-BEHAVIOR 规范 F01~F20）",
     "type": "library",
     "license": "MIT",
